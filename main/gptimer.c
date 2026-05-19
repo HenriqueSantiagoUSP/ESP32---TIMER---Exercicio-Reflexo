@@ -9,8 +9,8 @@
 
 #define TAG "REACTION"
 
-#define LED_PIN    17
-#define BUTTON_PIN 15
+#define LED_PIN    43
+#define BUTTON_PIN 0
 
 #define REACTION_TIMEOUT_US 5000000ULL  // 5 segundos em microssegundos
 #define DEBOUNCE_US 200000  // 200 ms
